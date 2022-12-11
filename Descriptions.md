@@ -3,7 +3,7 @@
 - (+-)X(%)
 - (stat)
 - unit_1 / unit_2
-- * (means same as above)
+- \* (means same as above)
 
 # Stats Battles
 
