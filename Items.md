@@ -1,5 +1,4 @@
 # Equipment
 
-[Armour](Armour)
-
-[Arcane Item](Item-Arcane-Item)
+- [Armour](Armour)
+- [Arcane Item](Item-Arcane-Item)
