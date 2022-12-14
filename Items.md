@@ -6,4 +6,4 @@
 # Banners & Followers
 
 - [Banner](Item-Banner)
-- [Banner](Item-Follower)
+- [Follower](Item-Follower)
