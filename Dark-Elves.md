@@ -7,4 +7,7 @@
 - [Morathi](Dark-Elves-Morathi)
 - [Rakarth](Dark-Elves-Rakarth)
 
-## [Unit Caps](Dark-Elves-Unit-Caps)
+# Race Specific
+
+- [Traits](Dark-Elves-Traits)
+- [Unit Caps](Dark-Elves-Unit-Caps)
