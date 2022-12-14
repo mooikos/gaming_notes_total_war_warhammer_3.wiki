@@ -1,6 +1,6 @@
 # common
 
-potential prefix "__flying_\__"
+potential prefix "_flying_\_"
 - **infantry_melee**
 - **infantry_missile**
 - **cavalry_melee**
