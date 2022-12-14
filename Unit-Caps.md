@@ -16,8 +16,8 @@
 
 # special
 
-**same_as_above**
+- **same_as_above**
 
 # rare
 
-**same_as_above**
+- **same_as_above**
