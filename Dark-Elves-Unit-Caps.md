@@ -25,7 +25,7 @@
 - dark_riders_shields
 - dark_riders_repeater_crossbows
 
-rakarth
+_rakarth_
 - explosive_squig
 
 
