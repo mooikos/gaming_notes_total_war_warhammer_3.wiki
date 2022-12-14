@@ -1,6 +1,7 @@
 # General Info
 
 - [Descriptions](Descriptions)
+- [Traits](Traits)
 - [Armies Compositions](Armies-Compositions)
 
 # Campaigns
