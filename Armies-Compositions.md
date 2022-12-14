@@ -1,6 +1,6 @@
 # Ranged Waiting
 
-- 1 [Standard Hero Set](#Standard-Hero-Set)
+- 1 [standard hero set](#Standard-Hero-Set)
 - 4 defensive infantry_melee
 - 2 offensive infantry_melee
 - 6 infantry_missile
@@ -10,7 +10,7 @@
 
 # Melee Engage
 
-- 1 [Standard Hero Set](#Standard-Hero-Set)
+- 1 [standard hero set](#Standard-Hero-Set)
 - 6 offensive infantry_melee / monstrous_infantry
 - 2 defensive infantry_melee
 - (optional) 4 cavalry_melee
