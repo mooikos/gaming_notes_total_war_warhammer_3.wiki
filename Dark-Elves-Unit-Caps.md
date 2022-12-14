@@ -36,6 +36,9 @@ rakarth
 - shades
 - cold_one_knights
 
+1 _rakarth_
+- giant_wolves
+
 2
 - black_guard_of_naggarond
 - har_ganeth_executioners
@@ -46,9 +49,6 @@ rakarth
 - cold_one_chariots
 - scourgerunner_chariots
 - feral_manticore
-
-1 _rakarth_
-- giant_wolves
 
 # Rare
 
@@ -62,8 +62,8 @@ rakarth
 - kharibdyss
 - bloodwrack_shrine
 
-3
-- black_dragon
-
 2 _rakarth_
 - feral_mammoth
+
+3
+- black_dragon
