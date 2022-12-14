@@ -3,6 +3,7 @@
 - [Descriptions](Descriptions)
 - [Traits](Traits)
 - [Armies Compositions](Armies-Compositions)
+- [Unit Caps](Unit-Caps)
 
 # Campaigns
 
