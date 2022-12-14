@@ -1,6 +1,6 @@
 # Ranged Waiting
 
-- 1 [standard hero set](#standard-hero-set)
+- 1 [Standard Hero Set](#Standard-Hero-Set)
 - 4 defensive infantry_melee
 - 2 offensive infantry_melee
 - 6 infantry_missile
@@ -10,7 +10,7 @@
 
 # Melee Engage
 
-- 1 [standard hero set](#standard-hero-set)
+- 1 [Standard Hero Set](#Standard-Hero-Set)
 - 6 offensive infantry_melee / monstrous_infantry
 - 2 defensive infantry_melee
 - (optional) 4 cavalry_melee
@@ -21,7 +21,7 @@
 - (optional) 4 war_machines
 
 
-## standard hero set
+# Standard Hero Set
 
 between 3 and 7 heroes
 - 1 tank (lord / hero)
