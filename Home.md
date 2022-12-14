@@ -5,6 +5,8 @@
 - [Armies Compositions](Armies-Compositions)
 - [Unit Caps](Unit-Caps)
 - [Items](Items)
+- [Races](Races)
+  - [Factions](Factions)
 
 # Campaigns
 
