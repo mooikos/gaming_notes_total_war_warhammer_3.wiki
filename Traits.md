@@ -1,12 +1,13 @@
 # Lords & Heroes
 
-aggressive (L)
-- +10% weapon_strength
-- +8 charge
+- aggressive (L)
+  - +10% weapon_strength
+  - +8 charge
 
-confident (HL)
-- +2 leadership_army
-- +10 leadership
+- confident (HL)
+  - +2 leadership_army
+  - +10 leadership
+
 cunning (L)
 - poison
 - +10% ambush_success
